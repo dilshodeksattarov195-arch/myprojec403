@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "notifydpdate",
+        "uuid": 3319511,
+        "checksum": "0lov9q"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
